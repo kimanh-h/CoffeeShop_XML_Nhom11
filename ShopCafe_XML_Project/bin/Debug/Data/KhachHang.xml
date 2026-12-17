@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?>
+<ShopCafe>
+  <Record>
+    <ID_KhachHang>1</ID_KhachHang>
+    <TenKhachHang>Lê Minh</TenKhachHang>
+    <SoDienThoai>0123456788</SoDienThoai>
+    <DiemTichLuy>10</DiemTichLuy>
+  </Record>
+  <Record>
+    <ID_KhachHang>2</ID_KhachHang>
+    <TenKhachHang>Hoàng Anh</TenKhachHang>
+    <SoDienThoai>0987654321</SoDienThoai>
+    <DiemTichLuy>5</DiemTichLuy>
+  </Record>
+  <Record>
+    <ID_KhachHang>3</ID_KhachHang>
+    <TenKhachHang>Phạm Dương Thúy Hạnh</TenKhachHang>
+    <SoDienThoai>0775396142</SoDienThoai>
+    <DiemTichLuy>13</DiemTichLuy>
+  </Record>
+</ShopCafe>

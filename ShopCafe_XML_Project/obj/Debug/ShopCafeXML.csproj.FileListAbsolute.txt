@@ -1,0 +1,8 @@
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\bin\Debug\Resources\cafe-banner.png
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\bin\Debug\ShopCafeXML.exe.config
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\bin\Debug\ShopCafeXML.exe
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\bin\Debug\ShopCafeXML.pdb
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\obj\Debug\ShopCafeXML.csproj.AssemblyReference.cache
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\obj\Debug\ShopCafeXML.csproj.CoreCompileInputs.cache
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\obj\Debug\ShopCafeXML.exe
+D:\THUYHANG\KH126\TH_WNC\MocCoffee_XML_Project_HoanChinh_v2\ShopCafe_XML_Project\obj\Debug\ShopCafeXML.pdb

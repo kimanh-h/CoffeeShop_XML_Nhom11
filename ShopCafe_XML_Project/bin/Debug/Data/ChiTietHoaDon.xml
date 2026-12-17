@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<ShopCafe>
+  <Record>
+    <ID_CTHD>1</ID_CTHD>
+    <ID_HoaDon>1</ID_HoaDon>
+    <ID_Mon>1</ID_Mon>
+    <SoLuong>2</SoLuong>
+    <ThanhTien>40000</ThanhTien>
+  </Record>
+  <Record>
+    <ID_CTHD>2</ID_CTHD>
+    <ID_HoaDon>1</ID_HoaDon>
+    <ID_Mon>3</ID_Mon>
+    <SoLuong>1</SoLuong>
+    <ThanhTien>15000</ThanhTien>
+  </Record>
+  <Record>
+    <ID_CTHD>3</ID_CTHD>
+    <ID_HoaDon>2</ID_HoaDon>
+    <ID_Mon>3</ID_Mon>
+    <SoLuong>1</SoLuong>
+    <ThanhTien>15000</ThanhTien>
+    <ID_KhachHang>3</ID_KhachHang>
+  </Record>
+  <Record>
+    <ID_CTHD>4</ID_CTHD>
+    <ID_HoaDon>2</ID_HoaDon>
+    <ID_Mon>5</ID_Mon>
+    <SoLuong>1</SoLuong>
+    <ThanhTien>20000</ThanhTien>
+    <ID_KhachHang>3</ID_KhachHang>
+  </Record>
+</ShopCafe>

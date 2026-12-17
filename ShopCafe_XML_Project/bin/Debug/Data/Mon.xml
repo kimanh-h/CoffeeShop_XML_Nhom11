@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<ShopCafe>
+  <Record>
+    <ID_Mon>1</ID_Mon>
+    <TenMon>Cà phê den</TenMon>
+    <Gia>20000</Gia>
+    <LoaiMon>Ð? u?ng</LoaiMon>
+  </Record>
+  <Record>
+    <ID_Mon>2</ID_Mon>
+    <TenMon>Cà phê s?a</TenMon>
+    <Gia>25000</Gia>
+    <LoaiMon>Ð? u?ng</LoaiMon>
+  </Record>
+  <Record>
+    <ID_Mon>3</ID_Mon>
+    <TenMon>Bánh mì</TenMon>
+    <Gia>15000</Gia>
+    <LoaiMon>Đồ ăn</LoaiMon>
+  </Record>
+  <Record>
+    <ID_Mon>4</ID_Mon>
+    <TenMon>Trà dào</TenMon>
+    <Gia>30000</Gia>
+    <LoaiMon>Ð? u?ng</LoaiMon>
+  </Record>
+  <Record>
+    <ID_Mon>5</ID_Mon>
+    <TenMon>Trà sữa</TenMon>
+    <Gia>20000</Gia>
+    <LoaiMon>Trà</LoaiMon>
+  </Record>
+</ShopCafe>

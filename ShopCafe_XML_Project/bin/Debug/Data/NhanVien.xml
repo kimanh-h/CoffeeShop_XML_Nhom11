@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?>
+<ShopCafe>
+  <Record>
+    <ID_NhanVien>1</ID_NhanVien>
+    <TenNhanVien>Nguyễn Văn A</TenNhanVien>
+    <ChucVu>Quản lý</ChucVu>
+    <MatKhau>123456</MatKhau>
+  </Record>
+  <Record>
+    <ID_NhanVien>2</ID_NhanVien>
+    <TenNhanVien>Tr?n Th? B</TenNhanVien>
+    <ChucVu>Nhân viên</ChucVu>
+    <MatKhau>123456</MatKhau>
+  </Record>
+  <Record>
+    <ID_NhanVien>3</ID_NhanVien>
+    <TenNhanVien>Phạm Dương Thúy Hằng</TenNhanVien>
+    <ChucVu>Quản lý</ChucVu>
+    <MatKhau>123456</MatKhau>
+  </Record>
+</ShopCafe>

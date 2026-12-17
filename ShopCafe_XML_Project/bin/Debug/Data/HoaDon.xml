@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<ShopCafe>
+  <Record>
+    <ID_HoaDon>1</ID_HoaDon>
+    <NgayLap>2026-12-17T00:31:13.07+07:00</NgayLap>
+    <TongTien>50000</TongTien>
+    <ID_NhanVien>1</ID_NhanVien>
+  </Record>
+  <Record>
+    <ID_HoaDon>2</ID_HoaDon>
+    <NgayLap>2026-12-17T01:35:54.013+07:00</NgayLap>
+    <TongTien>35000</TongTien>
+  </Record>
+</ShopCafe>
